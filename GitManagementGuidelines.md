@@ -128,8 +128,8 @@ Steps for resolving conflicts:
    git push origin -u <new-branch-name>
    ```
 
-注意：リモートブランチ名を変更する際は、チームメンバーに通知してください。
-Note: Notify team members when renaming a remote branch.
+注意：リモートブランチ名を変更する際は、チームメンバーに通知してください。共有リポジトリでのリベースの使用は避けてください。
+Note: Notify team members when renaming a remote branch. Avoid using rebase on shared repositories.
 
 ---
 
